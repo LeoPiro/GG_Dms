@@ -1,5 +1,5 @@
 pack_name: Player Houses
-revision: 249
+revision: 250
 houses:
   duktak06 - Alelade DM:
     x: 4064
@@ -329,6 +329,10 @@ houses:
     x: 3660
     y: 3509
     owner: stemcell77
+  natryl - Telescope Island:
+    x: 1215
+    y: 690
+    owner: natryl
   arnakk2424 - Terran inn:
     x: 840
     y: 1447
