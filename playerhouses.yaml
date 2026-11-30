@@ -1,6 +1,10 @@
 pack_name: Player Houses
-revision: 251
+revision: 252
 houses:
+  natryl - 1D-N:
+    x: 1219
+    y: 688
+    owner: natryl
   duktak06 - Alelade DM:
     x: 4064
     y: 490
