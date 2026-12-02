@@ -1,5 +1,5 @@
 pack_name: GG DOCKMASTERS
-revision: 230
+revision: 231
 dockmasters:
   1A-S:
     x: 746
@@ -141,10 +141,6 @@ dockmasters:
     x: 3535
     y: 1488
     owner: doots
-  5F-E:
-    x: 3645
-    y: 1559
-    owner: ManMix
   6A-E:
     x: 3634
     y: 1634
