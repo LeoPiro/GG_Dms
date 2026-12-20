@@ -1,5 +1,5 @@
 pack_name: Player Houses
-revision: 252
+revision: 253
 houses:
   natryl - 1D-N:
     x: 1219
@@ -25,6 +25,10 @@ houses:
     x: 2265
     y: 3270
     owner: dhamonick
+  grom0539 - Boat Caravan (Main):
+    x: 2646
+    y: 359
+    owner: grom0539
   xblastrox - Boat House:
     x: 3972
     y: 1453
