@@ -1,5 +1,5 @@
 pack_name: GG DOCKMASTERS
-revision: 231
+revision: 232
 dockmasters:
   1A-S:
     x: 746
@@ -268,7 +268,7 @@ dockmasters:
   XD13:
     x: 3190
     y: 2935
-    owner: Circles
+    owner: Gaizka
   XD14:
     x: 3368
     y: 2789
