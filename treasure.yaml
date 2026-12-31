@@ -246,6 +246,56 @@ markers:
     y: 1978
     owner: "unknown"
 
+  A49:
+    x: 2956
+    y: 649
+    owner: "unknown"
+
+  A50:
+    x: 2921
+    y: 756
+    owner: "unknown"
+
+  A51:
+    x: 2983
+    y: 850
+    owner: "unknown"
+
+  A52:
+    x: 2851
+    y: 952
+    owner: "unknown"
+
+  A53:
+    x: 2932
+    y: 1019
+    owner: "unknown"
+
+  A54:
+    x: 3048
+    y: 982
+    owner: "unknown"
+
+  A55:
+    x: 3188
+    y: 980
+    owner: "unknown"
+
+  A56:
+    x: 3180
+    y: 860
+    owner: "unknown"
+
+  A57:
+    x: 3060
+    y: 758
+    owner: "unknown"
+
+  A58:
+    x: 3100
+    y: 668
+    owner: "unknown"
+
   # === CC (Center) Markers ===
   CC1:
     x: 838
