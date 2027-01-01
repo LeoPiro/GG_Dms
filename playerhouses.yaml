@@ -1,5 +1,5 @@
 pack_name: Player Houses
-revision: 255
+revision: 256
 houses:
   natryl - 1D-N:
     x: 1219
@@ -97,6 +97,10 @@ houses:
     x: 1646
     y: 638
     owner: kur2k
+  intangibleshade - Eyes Outpost Safehouse:
+    x: 3070
+    y: 922
+    owner: intangibleshade
   anakin0351 - FORTRESS:
     x: 4070
     y: 3436
